@@ -1,26 +1,27 @@
 <div align="center">
 
-![MIA flight deck](assets/flight-deck.svg)
+![MIA orbital flight deck](assets/flight-deck.svg)
 
-**MIA / ARCHIVE TERMINAL**
-
-*Records are preserved. Truth is not guaranteed.*
-
-[AGOR](https://github.com/cron613/agor) · [REPOSITORIES](https://github.com/cron613?tab=repositories)
+[ **AGOR / COMPUTATION** ](https://github.com/cron613/agor) · [ **PROJECT DIRECTORY** ](https://github.com/cron613?tab=repositories)
 
 </div>
 
-## Mission registry
+## 01 / Subsystem registry
 
-| Designation | Subsystem | Function |
-|:--|:--|:--|
-| MIA | Narrative archive | Interactive fiction and resilient runtime |
-| AGOR | Computation | Language, compiler and virtual machine |
-| SPECTER | Interface | Experimental system architecture |
-| HARU | Linguistics | Morphological analysis |
+![MIA project subsystem panels](assets/subsystems.svg)
 
-## Telemetry
+## 02 / Repository telemetry
 
-![Repository telemetry](assets/telemetry.svg)
+![Measured GitHub repository telemetry](assets/telemetry.svg)
 
-> Fictional interface labels are decorative. Repository telemetry is updated by the scheduled workflow when enabled.
+## 03 / Archive transmission
+
+![Archive transmission](assets/archive.svg)
+
+<div align="center">
+
+**기록은 보존되나 진실은 보증되지 않는다.**
+
+*The flight deck and signals are fictional visual elements. Telemetry reports measured public repository statistics after synchronization.*
+
+</div>
